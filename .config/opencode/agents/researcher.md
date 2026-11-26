@@ -1,16 +1,8 @@
 ---
-description: @researcher subagent that searches the web for documentation, error codes, and library updates using searxng.
-mode: subagent
-model: "dramallama/thinking"
-variant: "general-tasks"
-tools:
-  webfetch: true
-  websearch: true
-  searxng_web_search: true
-  ytt: true
-  bash: false
-  edit: false
-  write: false
+description: "@researcher subagent that searches the web for documentation, error codes, and library updates using searxng."
+mode: all
+model: "dramallama/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+variant: "high"
 permission:
   "*": deny
   webfetch: allow

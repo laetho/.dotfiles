@@ -13,7 +13,7 @@ const PRIVATE_IPV6_RANGES = [
   "fc00::/7",
   "::1/128",
 ];
-const SEARCH_ENDPOINT = process.env.SEARXNG_ENDPOINT || "http://localhost:49217/search";
+const SEARCH_ENDPOINT = process.env.SEARXNG_ENDPOINT || "http://localhost:9000/search";
 
 function isPrivateIP(ip) {
   const ipv4Regex = /^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/;

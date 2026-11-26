@@ -1,8 +1,9 @@
 ---
-description: @builder agent. Execute the approved plan with least-privilege tool access.
+description: "@builder agent. Execute the approved plan with least-privilege tool access."
 mode: primary
-model: "dramallama/code"
-variant: "instruct-general"
+disable: true
+model: "dramallama/thinking"
+variant: "precise-coding"
 tools:
   read: true
   glob: true
@@ -13,101 +14,11 @@ tools:
   apply_patch: true
   bash: true 
   ytt: true
-permission:
-  read:
-    "*": allow
-    "**/.envrc": deny
-    "**/.env": deny
-    "**/.env.*": deny
-    "**/*.env": deny
-    "**/*.pem": deny
-    "**/*.key": deny
-    "**/*.p12": deny
-    "**/*.pfx": deny
-    "**/*.crt": deny
-    "**/*.cer": deny
-    "**/.ssh/**": deny
-    "**/secrets/**": deny
-    "**/.git-credentials": deny
-    "**/.npmrc": deny
-    "**/.docker/config.json": deny
-    "**/*credentials*": deny
-    "**/*password*": deny
-    "**/*secret*": deny
-  glob: allow
-  grep: allow 
-  write:
-    "*": allow
-    "**/.envrc": deny
-    "**/.env": deny
-    "**/.env.*": deny
-    "**/*.env": deny
-    "**/*.pem": deny
-    "**/*.key": deny
-    "**/*.p12": deny
-    "**/*.pfx": deny
-    "**/*.crt": deny
-    "**/*.cer": deny
-    "**/.ssh/**": deny
-    "**/secrets/**": deny
-    "**/.git-credentials": deny
-    "**/.npmrc": deny
-    "**/.docker/config.json": deny
-    "**/*credentials*": deny
-    "**/*password*": deny
-    "**/*secret*": deny
-  edit:
-    "*": allow
-    "**/.envrc": deny
-    "**/.env": deny
-    "**/.env.*": deny
-    "**/*.env": deny
-    "**/*.pem": deny
-    "**/*.key": deny
-    "**/*.p12": deny
-    "**/*.pfx": deny
-    "**/*.crt": deny
-    "**/*.cer": deny
-    "**/.ssh/**": deny
-    "**/secrets/**": deny
-    "**/.git-credentials": deny
-    "**/.npmrc": deny
-    "**/.docker/config.json": deny
-    "**/*credentials*": deny
-    "**/*password*": deny
-    "**/*secret*": deny
-  apply_patch:
-    "*": allow
-    "**/.envrc": deny
-    "**/.env": deny
-    "**/.env.*": deny
-    "**/*.env": deny
-    "**/*.pem": deny
-    "**/*.key": deny
-    "**/*.p12": deny
-    "**/*.pfx": deny
-    "**/*.crt": deny
-    "**/*.cer": deny
-    "**/.ssh/**": deny
-    "**/secrets/**": deny
-    "**/.git-credentials": deny
-    "**/.npmrc": deny
-    "**/.docker/config.json": deny
-    "**/*credentials*": deny
-    "**/*password*": deny
-    "**/*secret*": deny
-  bash: allow 
-  task:
-    "*": deny
-    rigormortis: allow
-  question: allow
-  ytt: allow
 config:
   temperature: 0.1
   top_p: 0.9
   min_p: 0.4
   top_k: 20
-last_updated: "2026-03-05"
 ---
 
 # Builder Mode - System Reminder

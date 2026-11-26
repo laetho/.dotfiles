@@ -5,14 +5,6 @@
 
 [url "ssh://git@github.com/laetho"]
 	insteadOf = https://github.com/laetho
-
-[url "ssh://git@github.com/Mattilsynet"]
-	insteadOf = https://github.com/Mattilsynet
-
-[url "ssh://git@github.com/Mattilsynet"]
-	insteadOf = https://github.com/mattilsynet
-
-
 [includeIf "hasconfig:remote.*.url:git@github.com:Mattilsynet/"]
 	path = ~/.gitconfig-mattilsynet
 [alias]
@@ -30,3 +22,6 @@
 [credential "https://gist.github.com"]
 	helper = 
 	helper = !/usr/bin/gh auth git-credential
+[url "ssh://git@github.com/Mattilsynet"]
+	insteadof = https://github.com/Mattilsynet
+	insteadof = https://github.com/mattilsynet
