@@ -22,6 +22,3 @@
 [credential "https://gist.github.com"]
 	helper = 
 	helper = !/usr/bin/gh auth git-credential
-[url "ssh://git@github.com/Mattilsynet"]
-	insteadof = https://github.com/Mattilsynet
-	insteadof = https://github.com/mattilsynet

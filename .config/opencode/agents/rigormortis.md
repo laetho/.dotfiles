@@ -2,8 +2,7 @@
 description: "@rigormortis agent for engineering rigor, quality, security, and documentation review."
 mode: subagent
 hidden: true
-model: "dramallama/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-variant: "high"
+model: "dramallama/Drama-Auto"
 last_updated: "2026-10-27"
 tools:
   read: true

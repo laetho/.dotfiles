@@ -22,15 +22,57 @@
       "disable": true
     }
   },
-  "model": "dramallama/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "model": "dramallama/Drama-Auto",
   "plugins": [
     {
       "package": "@mattilsynet/opencode-dramallama-provider",
       "options": {
         "baseURL": "http://aiapi.mattilsynet.no:8666/v1",
-        "managedSkills": true
       }
-    },
-    "@tarquinen/opencode-dcp@latest"
-  ]
+    }
+  ],
+  "providers": {
+    "gufo": {
+      "name": "Gufo",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "http://127.0.0.1:8080/v1"
+      },
+      "models": {
+        "deepseekv41": {
+          "modelID": "DeepSeek V4.1 Flash",
+          "name": "DeepSeek V4.1 Flash",
+          "capabilities": {
+            "tools": true,
+            "input": ["text"],
+            "output": ["text"],
+            "reasoning": {
+              "supported": true
+            }
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content"
+          },
+          "limit": {
+            "context": 1048576
+          }
+        }
+      }
+    }
+  },
+  "mcp": {
+    "servers": {
+      "terraform": {
+        "type": "local",
+        "command": [
+          "docker",
+          "run",
+          "-i",
+          "--rm",
+          "hashicorp/terraform-mcp-server:1.4.1",
+          "--toolsets=registry"
+        ]
+      }
+    }
+  }
 }

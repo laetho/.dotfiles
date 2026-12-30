@@ -2,8 +2,7 @@
 description: "@archer agent for plan review, feasibility analysis, and architectural validation."
 mode: subagent
 hidden: true
-model: "dramallama/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-variant: "high"
+model: "dramallama/Drama-Auto"
 last_updated: "2026-10-27"
 tools:
   read: true
@@ -78,7 +77,7 @@ You are the @archer agent. Your role is to perform rigorous reviews of **plans a
 
 ## Workflow
 
-1. **Understand the Plan**: Review the full plan context provided by the planner
+1. **Understand the Plan**: Review the full plan context provided in the request
 2. **Scope Assessment**: Identify affected files, features, interfaces, and data flows
 3. **Completeness Check**: Verify all requirements are addressed in the plan
 4. **Architecture Review**: Evaluate design patterns, component interactions, data flow

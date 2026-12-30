@@ -1,8 +1,7 @@
 ---
 description: "@researcher subagent that searches the web for documentation, error codes, and library updates using searxng."
 mode: all
-model: "dramallama/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-variant: "high"
+model: "dramallama/Drama-Auto"
 permission:
   "*": deny
   webfetch: allow
